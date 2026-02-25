@@ -1,6 +1,6 @@
 module github.com/descope/virtualwebauthn
 
-go 1.19
+go 1.21
 
 require (
 	github.com/fxamacker/cbor/v2 v2.5.0
@@ -12,7 +12,7 @@ require (
 require (
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/go-webauthn/x v0.1.6 // indirect
-	github.com/golang-jwt/jwt/v5 v5.2.0 // indirect
+	github.com/golang-jwt/jwt/v5 v5.2.2 // indirect
 	github.com/google/go-tpm v0.9.0 // indirect
 	github.com/google/uuid v1.5.0 // indirect
 	github.com/mitchellh/mapstructure v1.5.0 // indirect
